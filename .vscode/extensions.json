@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-toolsai.jupyter",
+        "ms-toolsai.datawrangler",
+        "charliermarsh.ruff",
+        "mechatroner.rainbow-csv",
+        "redhat.vscode-yaml",
+        "usernamehw.errorlens"
+    ]
+}
